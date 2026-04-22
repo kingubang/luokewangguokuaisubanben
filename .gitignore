@@ -1,0 +1,17 @@
+# Build outputs
+*.apk
+*.aab
+
+# Gradle
+.gradle/
+build/
+android/build/
+android/app/build/
+
+# IDE
+.idea/
+*.iml
+
+# Misc
+.DS_Store
+Thumbs.db

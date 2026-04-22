@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/nav_home">
+
+    <!-- 首页 -->
+    <fragment
+        android:id="@+id/nav_home"
+        android:name="com.lokworld.channel.ui.home.HomeFragment"
+        android:label="@string/nav_home"
+        tools:layout="@layout/fragment_home" />
+
+    <!-- 宠物列表 -->
+    <fragment
+        android:id="@+id/nav_pet"
+        android:name="com.lokworld.channel.ui.pet.PetListFragment"
+        android:label="@string/nav_pet"
+        tools:layout="@layout/fragment_pet_list" />
+
+    <!-- 论坛 -->
+    <fragment
+        android:id="@+id/nav_forum"
+        android:name="com.lokworld.channel.ui.forum.ForumHomeFragment"
+        android:label="@string/nav_forum"
+        tools:layout="@layout/fragment_forum_home" />
+
+    <!-- 聊天 -->
+    <fragment
+        android:id="@+id/nav_chat"
+        android:name="com.lokworld.channel.ui.chat.ChatListFragment"
+        android:label="@string/nav_chat"
+        tools:layout="@layout/fragment_chat_list" />
+
+    <!-- 个人中心 -->
+    <fragment
+        android:id="@+id/nav_profile"
+        android:name="com.lokworld.channel.ui.forum.ProfileFragment"
+        android:label="@string/nav_profile"
+        tools:layout="@layout/fragment_profile" />
+
+</navigation>

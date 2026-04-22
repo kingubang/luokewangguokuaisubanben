@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="@dimen/float_bubble_size"
+    android:layout_height="@dimen/float_bubble_size"
+    android:background="@drawable/bg_float_bubble">
+
+    <ImageView
+        android:layout_width="@dimen/icon_md"
+        android:layout_height="@dimen/icon_md"
+        android:layout_gravity="center"
+        android:src="@android:drawable/ic_menu_view"
+        android:contentDescription="悬浮窗" />
+
+</FrameLayout>

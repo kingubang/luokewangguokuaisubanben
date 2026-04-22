@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary Colors -->
+    <color name="primary">#FF6200EE</color>
+    <color name="primary_dark">#FF3700B3</color>
+    <color name="primary_light">#FFBB86FC</color>
+    <color name="secondary">#FF03DAC5</color>
+    <color name="secondary_variant">#FF018786</color>
+
+    <!-- Background Colors -->
+    <color name="background">#FFFFFFFF</color>
+    <color name="surface">#FFFFFFFF</color>
+    <color name="card_background">#FFF5F5F5</color>
+
+    <!-- Text Colors -->
+    <color name="text_primary">#FF212121</color>
+    <color name="text_secondary">#FF757575</color>
+    <color name="text_hint">#FFBDBDBD</color>
+    <color name="text_on_primary">#FFFFFFFF</color>
+
+    <!-- Status Colors -->
+    <color name="success">#FF4CAF50</color>
+    <color name="warning">#FFFFC107</color>
+    <color name="error">#FFF44336</color>
+    <color name="info">#FF2196F3</color>
+
+    <!-- Pet Quality Colors -->
+    <color name="pet_legend">#FFFFD700</color>
+    <color name="pet_epic">#FF9C27B0</color>
+    <color name="pet_rare">#FF2196F3</color>
+    <color name="pet_uncommon">#FF4CAF50</color>
+    <color name="pet_common">#FF9E9E9E</color>
+
+    <!-- VIP Colors -->
+    <color name="vip_gold">#FFFFD700</color>
+    <color name="vip_silver">#FFC0C0C0</color>
+
+    <!-- Chat Colors -->
+    <color name="chat_me_bg">#FFE3F2FD</color>
+    <color name="chat_other_bg">#FFF5F5F5</color>
+
+    <!-- Divider -->
+    <color name="divider">#FFE0E0E0</color>
+
+    <!-- Status Bar -->
+    <color name="status_bar">#FF3700B3</color>
+</resources>

@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">洛克世界频道</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">首页</string>
+    <string name="nav_pet">宠物</string>
+    <string name="nav_forum">论坛</string>
+    <string name="nav_chat">聊天</string>
+    <string name="nav_profile">我的</string>
+
+    <!-- Pet -->
+    <string name="pet_list_title">宠物列表</string>
+    <string name="pet_detail_title">宠物详情</string>
+    <string name="pet_compare_title">宠物对比</string>
+    <string name="pet_basic_info">基础信息</string>
+    <string name="pet_cultivation">培养推荐</string>
+    <string name="pet_capture">捕获信息</string>
+    <string name="pet_advance">进阶信息</string>
+    <string name="pet_variant">异色</string>
+    <string name="pet_compare_hint">请选择两个宠物进行对比</string>
+    <string name="select_pet_1">选择宠物1</string>
+    <string name="select_pet_2">选择宠物2</string>
+    <string name="start_compare">开始对比</string>
+
+    <!-- Forum -->
+    <string name="forum_home_title">论坛</string>
+    <string name="post_title">发帖</string>
+    <string name="post_detail_title">帖子详情</string>
+    <string name="profile_title">个人中心</string>
+    <string name="post_content_hint">分享你的想法...</string>
+    <string name="post_title_hint">输入标题</string>
+    <string name="publish">发布</string>
+    <string name="comment_hint">写下你的评论...</string>
+    <string name="send_comment">发送</string>
+    <string name="vip_tag">VIP</string>
+    <string name="team_selector_title">阵容推荐</string>
+    <string name="select_team">选择阵容</string>
+    <string name="confirm_selection">确认选择</string>
+    <string name="clear_selection">清空</string>
+
+    <!-- Chat -->
+    <string name="world_chat_title">世界频道</string>
+    <string name="message_list_title">消息列表</string>
+    <string name="send_message">发送</string>
+    <string name="message_hint">输入消息...</string>
+    <string name="no_messages">暂无消息</string>
+
+    <!-- Float Window -->
+    <string name="float_window_minimize">最小化</string>
+    <string name="float_window_close">关闭</string>
+    <string name="float_window_open">打开</string>
+    <string name="float_window_toast">悬浮窗已开启</string>
+
+    <!-- Common -->
+    <string name="loading">加载中...</string>
+    <string name="refresh">刷新</string>
+    <string name="retry">重试</string>
+    <string name="cancel">取消</string>
+    <string name="confirm">确认</string>
+    <string name="save">保存</string>
+    <string name="delete">删除</string>
+    <string name="edit">编辑</string>
+    <string name="search">搜索</string>
+    <string name="search_hint">搜索...</string>
+    <string name="no_data">暂无数据</string>
+    <string name="error_network">网络异常</string>
+    <string name="error_server">服务器异常</string>
+    <string name="error_unknown">未知错误</string>
+
+    <!-- Permission -->
+    <string name="permission_overlay_title">悬浮窗权限</string>
+    <string name="permission_overlay_message">需要悬浮窗权限才能在游戏中显示宠物信息</string>
+    <string name="permission_grant">去授权</string>
+
+    <!-- Notification -->
+    <string name="notification_channel_name">悬浮窗服务</string>
+    <string name="notification_channel_desc">保持悬浮窗在后台运行</string>
+    <string name="notification_title">洛克世界频道</string>
+    <string name="notification_content">悬浮窗服务运行中</string>
+
+    <!-- Login -->
+    <string name="login">登录</string>
+    <string name="logout">退出登录</string>
+    <string name="login_wechat">微信登录</string>
+    <string name="login_qq">QQ登录</string>
+    <string name="username">用户名</string>
+    <string name="password">密码</string>
+
+    <!-- Settings -->
+    <string name="settings">设置</string>
+    <string name="about">关于</string>
+    <string name="version">版本</string>
+</resources>
